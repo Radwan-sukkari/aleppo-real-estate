@@ -26,7 +26,6 @@ class HomePageAppBar extends StatelessWidget {
         GestureDetector(
           onTap: () async {
             final token = SharedPreferencesHelper.getData<String>(key: AppKeys.token);
-            print(token);
             token != null
                 ? context.push(context, SavedPage())
                 : showDialog(
