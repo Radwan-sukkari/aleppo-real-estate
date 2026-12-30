@@ -49,21 +49,10 @@ class _SearchPageState extends State<SearchPage> {
   void initState() {
     super.initState();
     _searchBloc = getIt<SearchBloc>();
-    widget.isFromFilter ? _searchQuery = widget.neighborhood! : _searchQuery = '';
-    if (widget.isFromFilter) {
-      _searchBloc.add(
-        EstatesSearchEvent(
-          area: widget.isFromFilter ? widget.neighborhood! : _searchQuery,
-          page: 1,
-          perPage: _pageSize,
-          IS: widget.IS,
-          attributesValues: widget.attributesValues,
-          attributesIds: widget.attributesIds,
-        ),
-      );
-    }
+    _searchQuery = widget.isFromFilter ? widget.neighborhood! : '';
     _pagingController.addPageRequestListener((pageKey) {
-      if (!_showInitialMessage) {
+      // A plain search waits for the first typed word. A filter already has its area.
+      if (widget.isFromFilter || !_showInitialMessage) {
         _loadMoreData(pageKey);
       }
     });
