@@ -1,6 +1,10 @@
-class AppUrl{
+class AppUrl {
   const AppUrl._();
 
-  static String appUrl = 'https://api.example.com/';
-
+  /// The server is not part of this repository. Set it when you run the app:
+  /// `flutter run --dart-define=API_URL=https://your-server/`
+  static const String appUrl = String.fromEnvironment(
+    'API_URL',
+    defaultValue: 'https://api.example.com/',
+  );
 }
