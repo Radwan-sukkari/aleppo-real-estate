@@ -61,6 +61,4 @@ Every push is analyzed and tested on Flutter 3.47.
 
 ---
 
-<sub>The listings and prices in the pictures are made up. Photos: Ahmad.aea.99 (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) and Hamod.syr (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) via Wikimedia Commons; Pexels; Unsplash.</sub>
-
-© Radwan Sukkari
+<sub>The code is © Radwan Sukkari. The listings and prices in the pictures are made up. Photos: Ahmad.aea.99 (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) and Hamod.syr (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) via Wikimedia Commons; Pexels; Unsplash.</sub>
