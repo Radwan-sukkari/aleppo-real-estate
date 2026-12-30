@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:phosphor_flutter/phosphor_flutter.dart';
+import 'package:real_estate_v2/common/const/app_icons.dart';
 import 'package:real_estate_v2/common/extensions/font_extensions.dart';
 import '../../../../common/const/app_consts.dart';
 import '../../../../common/util/helpers/shared_preferences_helper.dart';
@@ -91,9 +91,7 @@ class _AddDeleteFromSaveHomeCardState extends State<AddDeleteFromSaveHomeCard> {
                 }
               },
               child: Icon(
-                PhosphorIcons.bookmarkSimple(
-                  isSavedLocal ? PhosphorIconsStyle.fill : PhosphorIconsStyle.bold,
-                ),
+                isSavedLocal ? AppIcons.bookmarkFill : AppIcons.bookmarkBold,
                 color: context.colorScheme.primary,
                 size: 17,
               ),

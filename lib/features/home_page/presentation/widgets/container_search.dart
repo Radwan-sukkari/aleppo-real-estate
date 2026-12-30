@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:phosphor_flutter/phosphor_flutter.dart';
+import 'package:real_estate_v2/common/const/app_icons.dart';
 import 'package:real_estate_v2/common/extensions/font_extensions.dart';
 import 'package:real_estate_v2/common/extensions/navigator_extensions.dart';
 
@@ -29,7 +29,7 @@ class ContainerSearch extends StatelessWidget {
           //  mainAxisAlignment: MainAxisAlignment.start,
             children: [
               Icon(
-                PhosphorIcons.magnifyingGlass(),
+                AppIcons.search,
                 color: context.colorScheme.onPrimaryContainer,
               ),
                SizedBox(

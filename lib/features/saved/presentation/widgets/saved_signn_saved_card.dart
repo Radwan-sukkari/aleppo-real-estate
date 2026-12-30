@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:phosphor_flutter/phosphor_flutter.dart';
+import 'package:real_estate_v2/common/const/app_icons.dart';
 import 'package:real_estate_v2/common/extensions/font_extensions.dart';
 import 'package:real_estate_v2/common/extensions/navigator_extensions.dart';
 
@@ -46,7 +46,7 @@ final bool isGo;
               ),
               child: Center(
                 child: Icon(
-                  PhosphorIcons.bookmarkSimple(PhosphorIconsStyle.fill),
+                  AppIcons.bookmarkFill,
                   color: context.colorScheme.primary,
                   size: 20,
                 ),
