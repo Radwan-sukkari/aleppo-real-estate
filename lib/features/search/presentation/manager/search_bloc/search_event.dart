@@ -6,10 +6,10 @@ class EstatesSearchEvent extends SearchEvent{
   final int page;
   final int perPage;
 
-  final String? IS;
+  final String? estateType;
   final List<String>? attributesValues;
   final List<String>? attributesIds;
 
-  EstatesSearchEvent({required this.area,required this.page,required this.perPage, this.IS, this.attributesValues, this.attributesIds});
+  EstatesSearchEvent({required this.area,required this.page,required this.perPage, this.estateType, this.attributesValues, this.attributesIds});
 }
 

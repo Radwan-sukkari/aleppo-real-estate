@@ -284,7 +284,7 @@ class _FilterScreenState extends State<FilterScreen> {
                                                 neighborhood: selectedCity,
                                                 attributesIds: attributesId,
                                                 attributesValues: attributes,
-                                                IS: widget.estateType,
+                                                estateType: widget.estateType,
                                               ),
                                             );
                                           },

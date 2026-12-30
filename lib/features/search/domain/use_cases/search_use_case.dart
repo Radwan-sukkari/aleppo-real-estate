@@ -20,7 +20,7 @@ class SearchParams with Params {
   final String area;
   final int page;
   final int perPage;
-  final String? IS;
+  final String? estateType;
   final List<String>? attributesValues;
   final List<String>? attributesIds;
 
@@ -30,7 +30,7 @@ class SearchParams with Params {
     required this.perPage,
     this.attributesIds,
     this.attributesValues,
-    this.IS,
+    this.estateType,
   });
 
   @override
@@ -38,7 +38,7 @@ class SearchParams with Params {
         "neighborhood": area,
         "perPage": perPage,
         "page": page,
-        "type": IS,
+        "type": estateType,
         "attributesValues": attributesValues,
         "attributesIds": attributesIds,
       };

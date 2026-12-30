@@ -5,7 +5,7 @@ import 'package:real_estate_v2/common/extensions/font_extensions.dart';
 
 
 class AppCustomTextField extends StatelessWidget {
-  AppCustomTextField({
+  const AppCustomTextField({
     super.key,
     required this.controller,
     required this.hint,
@@ -49,11 +49,11 @@ class AppCustomTextField extends StatelessWidget {
   final EdgeInsetsGeometry? contentPadding;
   final Color? mainColor;
   final TextStyle? hintStyle;
-  Function()? onTap;
-  Color? filledColor;
-  int? mnLine;
-  int? mxLine;
-  FocusNode? focusNode;
+  final Function()? onTap;
+  final Color? filledColor;
+  final int? mnLine;
+  final int? mxLine;
+  final FocusNode? focusNode;
   final FormFieldValidator<String>? validator;
 
   @override

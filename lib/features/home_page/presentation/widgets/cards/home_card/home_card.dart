@@ -8,14 +8,13 @@ import 'package:real_estate_v2/features/home_page/presentation/widgets/cards/hom
 
 import '../../../../../item_details/presentation/pages/estate_details_screen.dart';
 import '../../../../../saved/presentation/widgets/add_delete_from_save_home_card.dart';
-import 'code_real_estate_home-card.dart';
-import 'image_real_estate_home-card.dart';
+import 'code_real_estate_home_card.dart';
+import 'image_real_estate_home_card.dart';
 import 'location_real_estate_home_card.dart';
 import 'main_container_home_card.dart';
 import 'name_real_estate_home_card.dart';
 
 class HomeCard extends StatefulWidget {
-  final item;
   final bool isSaved;
   final int id;
   final String? type;
@@ -29,7 +28,6 @@ class HomeCard extends StatefulWidget {
 
   const HomeCard(
       {super.key,
-      required this.item,
       required this.isSaved,
       required this.id,
       required this.type,

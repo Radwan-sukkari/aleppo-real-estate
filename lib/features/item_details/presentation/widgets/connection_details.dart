@@ -12,7 +12,7 @@ import '../../../home_page/data/models/get_contact_info.dart';
 class ConnectionDetails extends StatelessWidget {
   ConnectionDetails({super.key, required this.data});
 
-  GetContactInfo data;
+  final GetContactInfo data;
 
   final List<String> icons = [
     Assets.imagesTelegram,

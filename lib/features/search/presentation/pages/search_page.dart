@@ -22,19 +22,19 @@ class SearchPage extends StatefulWidget {
     super.key,
     this.attributesIds,
     this.attributesValues,
-    this.IS,
+    this.estateType,
     this.neighborhood,
     required this.isFromFilter,
   });
 
-  final String? IS;
+  final String? estateType;
   final String? neighborhood;
   final List<String>? attributesValues;
   final List<String>? attributesIds;
   final bool isFromFilter;
 
   @override
-  _SearchPageState createState() => _SearchPageState();
+  State<SearchPage> createState() => _SearchPageState();
 }
 
 class _SearchPageState extends State<SearchPage> {
@@ -64,7 +64,7 @@ class _SearchPageState extends State<SearchPage> {
         area: widget.isFromFilter ? widget.neighborhood! : _searchQuery,
         page: pageKey,
         perPage: _pageSize,
-        IS: widget.IS,
+        estateType: widget.estateType,
         attributesValues: widget.attributesValues,
         attributesIds: widget.attributesIds,
       ),
@@ -107,7 +107,7 @@ class _SearchPageState extends State<SearchPage> {
               _pagingController.appendPage(newItems, nextPageKey);
             }
           } else if (state.searchState.isFailed) {
-            _pagingController.error = state.searchState.isFailed ?? 'Error loading data';
+            _pagingController.error = 'Error loading data';
           }
         },
         child: Scaffold(

@@ -10,29 +10,29 @@ enum ButtonStyle { withoutAnimation, animated, icon, text }
 enum ImageType { assets, network }
 
 class AppButton extends StatelessWidget {
-  Color? outlineColor;
-  Color? filledColor;
-  Color? contentColor;
-  String? title;
-  TextStyle? textStyle;
-  String? image;
-  double? radius;
-  double? height;
-  double? imageHeight;
-  double? imageWidth;
-  double? iconSize;
-  double? width;
-  EdgeInsetsGeometry? contentPadding;
-  List<BoxShadow>? shadow;
-  IconData? icon;
-  Function()? onTap;
-  Function()? onDoubleTap;
+  final Color? outlineColor;
+  final Color? filledColor;
+  final Color? contentColor;
+  final String? title;
+  final TextStyle? textStyle;
+  final String? image;
+  final double? radius;
+  final double? height;
+  final double? imageHeight;
+  final double? imageWidth;
+  final double? iconSize;
+  final double? width;
+  final EdgeInsetsGeometry? contentPadding;
+  final List<BoxShadow>? shadow;
+  final IconData? icon;
+  final Function()? onTap;
+  final Function()? onDoubleTap;
 
-  ButtonContentType? buttonType;
-  ButtonStyle buttonStyle;
-  ImageType? imageType;
+  final ButtonContentType? buttonType;
+  final ButtonStyle buttonStyle;
+  final ImageType? imageType;
 
-  AppButton.animated({
+  const AppButton.animated({
     super.key,
     this.outlineColor,
     this.filledColor,
@@ -55,7 +55,7 @@ class AppButton extends StatelessWidget {
     required this.buttonType,
   }) : buttonStyle = ButtonStyle.animated;
 
-  AppButton.withoutAnimation({
+  const AppButton.withoutAnimation({
     super.key,
     this.outlineColor,
     this.contentColor,
@@ -78,20 +78,51 @@ class AppButton extends StatelessWidget {
     required this.buttonType,
   }) : buttonStyle = ButtonStyle.withoutAnimation;
 
-  AppButton.icon({
+  const AppButton.icon({
     super.key,
     required this.onTap,
     this.icon,
     this.iconSize,
     this.contentColor,
-  }) : buttonStyle = ButtonStyle.icon;
+  }) : buttonStyle = ButtonStyle.icon,
+        outlineColor = null,
+        filledColor = null,
+        title = null,
+        textStyle = null,
+        image = null,
+        radius = null,
+        height = null,
+        imageHeight = null,
+        imageWidth = null,
+        width = null,
+        contentPadding = null,
+        shadow = null,
+        onDoubleTap = null,
+        buttonType = null,
+        imageType = null;
 
-  AppButton.text({
+  const AppButton.text({
     super.key,
     required this.onTap,
     this.title,
     this.textStyle,
-  }) : buttonStyle = ButtonStyle.text;
+  }) : buttonStyle = ButtonStyle.text,
+        outlineColor = null,
+        filledColor = null,
+        contentColor = null,
+        image = null,
+        radius = null,
+        height = null,
+        imageHeight = null,
+        imageWidth = null,
+        iconSize = null,
+        width = null,
+        contentPadding = null,
+        shadow = null,
+        icon = null,
+        onDoubleTap = null,
+        buttonType = null,
+        imageType = null;
 
   @override
   Widget build(BuildContext context) {

@@ -22,7 +22,7 @@ class SeeMorePage extends StatefulWidget {
   const SeeMorePage({super.key, required this.category, required this.title});
 
   @override
-  _SeeMorePageState createState() => _SeeMorePageState();
+  State<SeeMorePage> createState() => _SeeMorePageState();
 }
 
 class _SeeMorePageState extends State<SeeMorePage> {
@@ -67,8 +67,7 @@ class _SeeMorePageState extends State<SeeMorePage> {
               _pagingController.appendPage(newItems, nextPageKey + 1);
             }
           } else if (state.seeMoreState.isFailed) {
-            _pagingController.error =
-                state.seeMoreState.isInit ?? 'Error loading data';
+            _pagingController.error = 'Error loading data';
           }
         },
         child: Scaffold(
@@ -116,7 +115,6 @@ class _SeeMorePageState extends State<SeeMorePage> {
                   ),
                   builderDelegate: PagedChildBuilderDelegate<Estate>(
                     itemBuilder: (context, item, index) => HomeCard(
-                      item: item,
                       isSaved: item.isSaved,
                       slug: item.slug,
                       id: item.id,

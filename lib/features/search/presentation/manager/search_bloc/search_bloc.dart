@@ -25,7 +25,7 @@ class SearchBloc extends Bloc<SearchEvent, SearchState> {
       perPage: event.perPage,
       attributesIds: event.attributesIds,
       attributesValues: event.attributesValues,
-      IS: event.IS,
+      estateType: event.estateType,
     );
     final homePageState = await searchUseCase(searchParams);
     homePageState.fold((l) => emit(state.copWith(searchState: const BlocStateData.failed())), (r) {

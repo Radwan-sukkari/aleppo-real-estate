@@ -10,8 +10,8 @@ typedef BodyMap = Map<String, dynamic>;
 
 typedef DataResponse<T> = Future<Either<Failure, T>>;
 
-abstract class UseCase<Type, Params> {
-  DataResponse<Type> call(Params params);
+abstract class UseCase<T, Params> {
+  DataResponse<T> call(Params params);
 }
 
 mixin Params {

@@ -73,7 +73,6 @@ class _HomeCategoryTitleListState extends State<HomeCategoryTitleList> {
                       return Padding(
                         padding: REdgeInsets.only(left: 10).w,
                         child: HomeCard(
-                          item: widget.categories[index],
                           isSaved: realEstate.isSaved,
                           id: realEstate.id,
                           slug: realEstate.slug,
