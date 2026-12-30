@@ -25,7 +25,7 @@ class SecondAppBar extends StatelessWidget {
         const Spacer(),
         GestureDetector(
           onTap: () async {
-            context.pushAndReplace(context, HomePage());
+            context.pushAndReplace(context, const HomePage());
           },
           child: Container(
             height: 40.h,

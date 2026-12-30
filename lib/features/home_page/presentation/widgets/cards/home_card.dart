@@ -51,7 +51,7 @@ class HomeCard extends StatelessWidget {
                    borderRadius: BorderRadius.circular(40).r,
                    color: Colors.white,
                  ),
-                 child: SavedIcon(size: 17, isSaved: true,),
+                 child: const SavedIcon(size: 17, isSaved: true,),
                ),
                 ),
               ],

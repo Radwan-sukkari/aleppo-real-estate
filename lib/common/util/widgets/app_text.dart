@@ -9,7 +9,7 @@ import '../style/font_style.dart';
 class AppText extends StatelessWidget {
   AppText(
     this.text, {
-    Key? key,
+    super.key,
     this.strutStyle,
     this.textAlign,
     this.textDirection,
@@ -27,8 +27,7 @@ class AppText extends StatelessWidget {
     this.height,
     this.figmaLineHeight,
     this.scrollText = false,
-  })  : style = (style ?? const TextStyle()).copyWith(color: color),
-        super(key: key);
+  })  : style = (style ?? const TextStyle()).copyWith(color: color);
 
   final String text;
   final StrutStyle? strutStyle;

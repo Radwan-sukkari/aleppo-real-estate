@@ -1,4 +1,3 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
 class HomePageShimmerCard extends StatelessWidget {
@@ -25,7 +24,7 @@ class HomePageShimmerCard extends StatelessWidget {
                 ),
                 color: Colors.white),
           ),
-          SizedBox(
+          const SizedBox(
             height: 10,
           ),
           Padding(

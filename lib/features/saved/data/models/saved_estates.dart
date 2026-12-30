@@ -141,7 +141,7 @@ class SavedEstate {
         "neighborhood": neighborhood,
         "isSaved": isSaved,
         //  "images": List<dynamic>.from(images.map((x) => x.toJson())),
-        "primaryImage": primaryImage == null ? null : primaryImage!.toJson(),
+        "primaryImage": primaryImage?.toJson(),
         //  "createdAt": createdAt.toIso8601String(),
         //  "updatedAt": updatedAt.toIso8601String(),
         //  "deletedAt": deletedAt,

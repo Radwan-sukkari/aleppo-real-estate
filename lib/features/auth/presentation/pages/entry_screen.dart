@@ -19,7 +19,7 @@ class EntryScreen extends StatelessWidget {
             fit: BoxFit.cover,
           ),
           Container(
-            color: context.shadow.withOpacity(.6),
+            color: context.shadow.withValues(alpha: .6),
             width: double.infinity,
           ),
           const EntryForm(),

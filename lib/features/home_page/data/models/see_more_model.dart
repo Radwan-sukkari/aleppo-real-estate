@@ -136,10 +136,10 @@ class MetaData {
   final int? lastPage;
   final String? lastPageUrl;
   final List<Link> links;
-  final dynamic? nextPageUrl;
+  final dynamic nextPageUrl;
   final String? path;
   final int? perPage;
-  final dynamic? prevPageUrl;
+  final dynamic prevPageUrl;
   final int? to;
   final int? total;
 

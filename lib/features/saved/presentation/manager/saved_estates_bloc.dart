@@ -45,11 +45,9 @@ class SavedEstatesBloc extends Bloc<SavedEstatesEvent, SavedEstatesState> {
     deleteSavedEstates.fold(
       (l) {
         emit(state.copWith(deleteSavesEstatesState: const BlocStateData.failed()));
-        print("iam on feild");
       },
       (r) {
         emit(state.copWith(deleteSavesEstatesState: BlocStateData.success(r)));
-        print("i am on success");
         event.onSuccess();
       },
     );

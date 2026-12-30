@@ -149,12 +149,12 @@ class _EstateDetailsScreenState extends State<EstateDetailsScreen> {
                               children: [
                                 Icon(
                                   Icons.my_location,
-                                  color: const Color(0xff010B38).withOpacity(.6),
+                                  color: const Color(0xff010B38).withValues(alpha: .6),
                                 ),
                                 10.horizontalSpace,
                                 AppText.titleSmall(
                                   '${state.estateDetailsModel!.data!.city ?? ''} - ${state.estateDetailsModel!.data!.neighborhood ?? ''}',
-                                  color: const Color(0xff010B38).withOpacity(.6),
+                                  color: const Color(0xff010B38).withValues(alpha: .6),
                                 ),
                               ],
                             ),

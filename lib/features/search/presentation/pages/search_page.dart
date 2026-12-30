@@ -149,7 +149,7 @@ class _SearchPageState extends State<SearchPage> {
                       SizedBox(width: 12.w),
                       GestureDetector(
                         onTap: () {
-                          widget.isFromFilter ? context.pushAndRemove(context, HomePage()) : context.pop();
+                          widget.isFromFilter ? context.pushAndRemove(context, const HomePage()) : context.pop();
                         },
                         child: Container(
                           height: 40.h,

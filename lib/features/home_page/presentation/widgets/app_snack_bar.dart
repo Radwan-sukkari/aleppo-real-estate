@@ -2,13 +2,12 @@ import 'package:flutter/material.dart';
 
 class AppSnackBar extends SnackBar {
   AppSnackBar({
-    Key? key,
+    super.key,
     required String content,
     required int duration,
     required bool isIndicator ,
   }) : super(
-    key: key,
-    backgroundColor: Colors.blue.withOpacity(0.70),
+    backgroundColor: Colors.blue.withValues(alpha: 0.70),
     behavior: SnackBarBehavior.floating,
     margin: const EdgeInsets.all(16),
     shape: RoundedRectangleBorder(

@@ -68,7 +68,7 @@ class SavedPage extends StatelessWidget {
                           }
                           return Expanded(
                             child: RefreshIndicator(
-                              backgroundColor: context.colorScheme.primary.withOpacity(0.6),
+                              backgroundColor: context.colorScheme.primary.withValues(alpha: 0.6),
                               color: Colors.white,
                               onRefresh: () async {
                                 context.read<SavedEstatesBloc>().add(GetSavedEstatesEvent());

@@ -11,8 +11,6 @@ class ThemesColorScheme{
       onError: Colors.white,
       surface: Color(0xff000929),
       onSurface: Color(0xffC8C9CC),
-      background: Color(0xffF5F5F5),
-      onBackground: Color(0xff3D405B),
       onPrimaryContainer: Color(0xff898890
       ),
       onSecondaryContainer: Color(0xffF8F8F8),

@@ -13,9 +13,8 @@ extension ThemeExtensions on BuildContext{
 
   Color get primaryColor => colorScheme.primary;
 
-  Color get onBackGoundColor => colorScheme.onBackground;
+  Color get onBackGoundColor => const Color(0xff3D405B);
 
-  Color get backGoundColor => colorScheme.background;
 
   Color get surface => colorScheme.surface;
 

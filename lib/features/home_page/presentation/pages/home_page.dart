@@ -40,7 +40,7 @@ class _HomePageState extends State<HomePage> {
         body: BlocBuilder<HomeBloc, HomeState>(
           builder: (context, state) {
             return RefreshIndicator(
-              backgroundColor: context.colorScheme.primary.withOpacity(0.75),
+              backgroundColor: context.colorScheme.primary.withValues(alpha: 0.75),
               color: context.colorScheme.onPrimary,
               onRefresh: () async {
                 BlocProvider.of<HomeBloc>(context).add(HomePageEvent());
@@ -71,7 +71,7 @@ class _HomePageState extends State<HomePage> {
                           builder: (context, state) {
                             return BlocStateDataBuilder(
                                 data: state,
-                                onLoading: HomePageShimmer(),
+                                onLoading: const HomePageShimmer(),
                                 onFailed: SizedBox(
                                   height: 0.58.sh,
                                   child: Center(

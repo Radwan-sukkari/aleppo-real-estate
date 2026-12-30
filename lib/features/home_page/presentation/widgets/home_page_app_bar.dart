@@ -27,7 +27,7 @@ class HomePageAppBar extends StatelessWidget {
           onTap: () async {
             final token = SharedPreferencesHelper.getData<String>(key: AppKeys.token);
             token != null
-                ? context.push(context, SavedPage())
+                ? context.push(context, const SavedPage())
                 : showDialog(
                     context: context,
                     builder: (BuildContext context) {

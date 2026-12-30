@@ -13,7 +13,7 @@ import '../pages/saved_page.dart';
 class SavedSignSavedCard extends StatelessWidget {
   final int id;
 final bool isGo;
-  SavedSignSavedCard({super.key, required this.id, required this.isGo});
+  const SavedSignSavedCard({super.key, required this.id, required this.isGo});
 
   @override
   Widget build(BuildContext context) {
@@ -33,7 +33,7 @@ final bool isGo;
                         ScaffoldMessenger.of(context).showSnackBar(
                             AppSnackBar(content: ' تم الالغاء من المحفوظات', duration: 600, isIndicator: false,)
                         );
-                      isGo==true?  context.pushAndReplace(context, SavedPage()):SizedBox();
+                      isGo==true?  context.pushAndReplace(context, const SavedPage()):const SizedBox();
                       }));
             },
             child: Container(

@@ -33,7 +33,7 @@ class SavedSearchShimmer extends StatelessWidget {
                             bottomRight: Radius.circular(12)),
                         color: Colors.white),
                   ),
-                  SizedBox(
+                  const SizedBox(
                     width: 12,
                   ),
                   Padding(
@@ -53,7 +53,7 @@ class SavedSearchShimmer extends StatelessWidget {
                                     color: Colors.white),
                               ),
                             ),
-                            SizedBox(
+                            const SizedBox(
                               width: 35,
                             ),
                             Padding(

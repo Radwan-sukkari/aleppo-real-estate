@@ -23,7 +23,7 @@ class ItemDetailShimmer extends StatelessWidget {
                     color: Colors.white,
                   ),
                 ),
-                SizedBox(
+                const SizedBox(
                   height: 20,
                 ),
                 Padding(
@@ -61,7 +61,7 @@ class ItemDetailShimmer extends StatelessWidget {
                                   borderRadius: BorderRadius.circular(12),
                                   color: Colors.white),
                             ),
-                            Spacer(),
+                            const Spacer(),
                             Container(
                               width: 0.2685.sw,
                               height: 0.018.sh,
@@ -290,7 +290,7 @@ class ItemDetailShimmer extends StatelessWidget {
                                   borderRadius: BorderRadius.circular(12),
                                   color: Colors.white),
                             ),
-                            Spacer(),
+                            const Spacer(),
                             Container(
                               width: 0.2685.sw,
                               height: 0.018.sh,
@@ -300,7 +300,7 @@ class ItemDetailShimmer extends StatelessWidget {
                             ),
                           ],
                         ),
-                        SizedBox(height: 16,),
+                        const SizedBox(height: 16,),
                         Row(
                           children: [
                             Container(
@@ -334,7 +334,7 @@ class ItemDetailShimmer extends StatelessWidget {
 
                           ],
                         ),
-                        SizedBox(height: 16,),
+                        const SizedBox(height: 16,),
                         Row(
                           children: [
                             Container(
@@ -368,7 +368,7 @@ class ItemDetailShimmer extends StatelessWidget {
 
                           ],
                         ),
-                        SizedBox(height: 16,),
+                        const SizedBox(height: 16,),
 
 
 

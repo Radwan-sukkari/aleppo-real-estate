@@ -173,8 +173,8 @@ class _FilterScreenState extends State<FilterScreen> {
                         padding: EdgeInsetsDirectional.all(20.w.h),
                         itemCount: 10,
                         itemBuilder: (context, index) => Shimmer.fromColors(
-                          highlightColor: context.primaryColor.withOpacity(.5),
-                          baseColor: Colors.grey.withOpacity(.2),
+                          highlightColor: context.primaryColor.withValues(alpha: .5),
+                          baseColor: Colors.grey.withValues(alpha: .2),
                           child: AppButton.withoutAnimation(
                             buttonType: ButtonContentType.text,
                             title: '',

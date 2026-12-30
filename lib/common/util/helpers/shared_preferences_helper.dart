@@ -28,7 +28,6 @@ class SharedPreferencesHelper {
   static Future<bool?> saveData({required String key, required dynamic value}) async {
     if (sharedPreferences == null) {
       if (kDebugMode) {
-        print("SharedPreferences not initialized");
       }
       return null;
     }
@@ -40,7 +39,6 @@ class SharedPreferencesHelper {
       if (value is double) return await sharedPreferences!.setDouble(key, value);
     } catch (e) {
       if (kDebugMode) {
-        print("Failed to save data: $e");
       }
       return null;
     }

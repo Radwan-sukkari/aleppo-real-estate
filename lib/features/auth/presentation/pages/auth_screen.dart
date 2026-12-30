@@ -27,14 +27,14 @@ class AuthScreen extends StatelessWidget {
             height: .45.sh,
             width: double.infinity,
             decoration: BoxDecoration(
-              color: context.shadow.withOpacity(.6),
+              color: context.shadow.withValues(alpha: .6),
               borderRadius: BorderRadius.only(
                 bottomLeft: Radius.circular(16.r),
                 bottomRight: Radius.circular(16.r),
               ),
             ),
           ),
-          AuthForm(),
+          const AuthForm(),
         ],
       ),
     );

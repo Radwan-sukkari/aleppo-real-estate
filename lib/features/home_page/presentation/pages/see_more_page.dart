@@ -117,9 +117,9 @@ class _SeeMorePageState extends State<SeeMorePage> {
                   builderDelegate: PagedChildBuilderDelegate<Estate>(
                     itemBuilder: (context, item, index) => HomeCard(
                       item: item,
-                      isSaved: item.isSaved!,
-                      slug: item.slug!,
-                      id: item.id!,
+                      isSaved: item.isSaved,
+                      slug: item.slug,
+                      id: item.id,
                       type: item.type,
                       name: item.name,
                       price: item.price,
@@ -128,7 +128,7 @@ class _SeeMorePageState extends State<SeeMorePage> {
                       url: item.primaryImage!.url,
                       code: item.code,
                     ),
-                    newPageErrorIndicatorBuilder: (_) => SizedBox(),
+                    newPageErrorIndicatorBuilder: (_) => const SizedBox(),
                     firstPageProgressIndicatorBuilder: (_) => SizedBox(
                       height: 1300.h,
                       child: const Align(

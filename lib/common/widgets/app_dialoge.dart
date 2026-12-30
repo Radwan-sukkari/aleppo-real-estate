@@ -30,7 +30,7 @@ class AppDialog extends StatelessWidget {
           const SizedBox(height: 20),
           ElevatedButton(
             onPressed: () {
-              context.pushAndReplace(context, AuthScreen());
+              context.pushAndReplace(context, const AuthScreen());
             },
             style: ElevatedButton.styleFrom(
               backgroundColor: Theme.of(context).primaryColor,
