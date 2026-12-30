@@ -5,14 +5,15 @@ import 'package:real_estate_v2/common/extensions/font_extensions.dart';
 
 import '../../../../common/util/widgets/app_text.dart';
 import '../../data/models/home_page_model.dart';
+import '../home_section.dart';
 import '../pages/see_more_page.dart';
 import 'cards/home_card/home_card.dart';
 
 class HomeCategoryTitleList extends StatefulWidget {
   final List<RecentlyAdded> categories;
-  final String title;
+  final HomeSection section;
 
-  const HomeCategoryTitleList({super.key, required this.categories, required this.title});
+  const HomeCategoryTitleList({super.key, required this.categories, required this.section});
 
   @override
   State<HomeCategoryTitleList> createState() => _HomeCategoryTitleListState();
@@ -26,7 +27,7 @@ class _HomeCategoryTitleListState extends State<HomeCategoryTitleList> {
         Row(
           children: [
             widget.categories.isNotEmpty
-                ? AppText.titleLarge(widget.title, color: context.colorScheme.surface).animate().fade(duration: 800.milliseconds).slideY(begin: 1, end: 0)
+                ? AppText.titleLarge(widget.section.title, color: context.colorScheme.surface).animate().fade(duration: 800.milliseconds).slideY(begin: 1, end: 0)
                 : const SizedBox(
                     height: 0,
                   ),
@@ -37,16 +38,8 @@ class _HomeCategoryTitleListState extends State<HomeCategoryTitleList> {
                       Navigator.of(context).push(
                         MaterialPageRoute(
                           builder: (context) => SeeMorePage(
-                            category: widget.title == "المضافة حديثا"
-                                ? "newest"
-                                : widget.title == " للاستثمار"
-                                    ? "urgent"
-                                    : "investment",
-                            title: widget.title == "المضافة حديثا"
-                                ? "المضافة حديثا"
-                                : widget.title == " للاستثمار"
-                                    ? "للاستثمار"
-                                    : "للبيع العاجل",
+                            category: widget.section.category,
+                            title: widget.section.title,
                           ),
                         ),
                       );

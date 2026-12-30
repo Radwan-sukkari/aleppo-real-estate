@@ -10,6 +10,7 @@ import '../../../../common/util/widgets/app_text.dart';
 import '../../../../core/di/injection.dart';
 import '../../../../generated/assets.dart';
 import '../../data/models/home_page_model.dart';
+import '../home_section.dart';
 import '../manager/home_page_bloc/home_bloc.dart';
 import '../widgets/container_search.dart';
 import '../widgets/home_categor_title_list.dart';
@@ -96,23 +97,20 @@ class _HomePageState extends State<HomePage> {
                                       ),
                                       SizedBox(height: 0.0109.sh), //10
                                       ListView.builder(
-                                          itemCount: 3,
+                                          itemCount: HomeSection.values.length,
                                           physics: const NeverScrollableScrollPhysics(),
                                           shrinkWrap: true,
                                           itemBuilder: (context, index) {
+                                            final section = HomeSection.values[index];
                                             return Padding(
                                               padding: REdgeInsets.only(bottom: 0.01744.sh), //16
                                               child: HomeCategoryTitleList(
-                                                categories: index == 0
-                                                    ? state.recentlyAdded
-                                                    : index == 1
-                                                        ? state.investmentsEstates
-                                                        : state.urgentEstates,
-                                                title: index == 0
-                                                    ? "المضافة حديثا"
-                                                    : index == 1
-                                                        ? " للاستثمار"
-                                                        : "للبيع العاجل",
+                                                section: section,
+                                                categories: switch (section) {
+                                                  HomeSection.newest => state.recentlyAdded,
+                                                  HomeSection.investment => state.investmentsEstates,
+                                                  HomeSection.urgent => state.urgentEstates,
+                                                },
                                               ),
                                             );
                                           })
